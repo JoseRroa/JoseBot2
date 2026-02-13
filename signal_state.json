@@ -1,0 +1,1087 @@
+{
+  "__meta__": {
+    "reset_ts": 1770215627.5913568
+  },
+  "symbols": {
+    "ETHUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BTCUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SOLUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XAGUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ALPACAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XAUUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XRPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "HYPEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "RIVERUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "DOGEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BNBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "PAXGUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZECUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BNXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "1000PEPEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZILUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ARCUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ADAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ALPHAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BIRBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SUIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "LINKUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AVAXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "PUMPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BULLAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BCHUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "PORT3USDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ENAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "LTCUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ASTERUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "WLDUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "FILUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AXSUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ENSOUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "DOTUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZKPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "UXLINKUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "VIDTUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SXPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AGIXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "NEARUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ARBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AAVEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "WIFUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "UNIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "WLFIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "FARTCOINUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TAOUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZAMAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "OPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "OGUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "DASHUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TRUMPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "LINAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "MEMEFIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "LEVERUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SPACEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "CRVUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "NEIROETHUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XMRUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XPLUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "FTMUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SYNUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "1000SHIBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SENTUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "1000BONKUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BTRUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "HBARUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "WAVESUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "币安人生USDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TRXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "OMNIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ONDOUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "XLMUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AMBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "GUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "BSWUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "OCEANUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZKUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "CLOUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "VIRTUALUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "PENGUUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "GWEIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "PIPPINUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "STRAXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ANKRUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "FHEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "RENUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "UNFIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TSLAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ETCUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ICPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "LITUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "GALAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "STABLEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "APTUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "DGBUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "DUSKUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZORAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TROYUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "UAIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ATOMUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "STXUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "MERLUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "0GUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "SEIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "我踏马来了USDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "IPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TONUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "POLUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "AUCTIONUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "JUPUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZROUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "CHZUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ZENUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "HIFIUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "INJUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "FETUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "TIAUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    },
+    "ROSEUSDT": {
+      "count": 0,
+      "max_level_today": 0,
+      "last_sent_ts": 0,
+      "last_signal_price": null,
+      "pending_confirm": null,
+      "pending_retest": null,
+      "last_retest_ts": 0
+    }
+  }
+}

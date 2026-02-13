@@ -1,0 +1,2020 @@
+{
+  "symbols": {
+    "ETHUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314506.681967,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770221001.567823,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770206400000,
+        "last_candle_short": null
+      }
+    },
+    "BTCUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770296582.0493824,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770221003.908264,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770206400000,
+        "last_candle_short": null
+      }
+    },
+    "SOLUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307369.1005983,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770220358.1723962,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770192000000,
+        "last_candle_short": null
+      }
+    },
+    "XAGUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770328870.1058426,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770325200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336093.9673352,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "ALPACAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "XAUUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336096.8431835,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "XRPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "HYPEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "RIVERUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "BNBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314514.8427172,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770235241.8665304,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770220800000,
+        "last_candle_short": null
+      }
+    },
+    "DOGEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292826.6374679,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307377.8883407,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "PAXGUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336106.1325965,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZECUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336103.8617413,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770221018.5130975,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770206400000,
+        "last_candle_short": null
+      }
+    },
+    "BNXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "1000PEPEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770300029.1747117,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770296400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336108.973138,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "ARCUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770242550.97595,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770238800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZILUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314565.8805468,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ALPHAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ADAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307385.4555333,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307387.13687,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "SUIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292837.2133224,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "LINKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307391.1819894,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307392.8521216,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "BIRBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307445.5686707,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "AVAXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292844.6667857,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "PUMPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314544.2424803,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321795.8417535,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "BCHUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314531.9012623,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321781.8349085,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "BULLAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336194.843144,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "PORT3USDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ENAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307403.0732405,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "LTCUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307399.1470406,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307400.818952,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "ASTERUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770321790.6120238,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770318000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307407.621744,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "FILUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307412.8764803,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307414.559809,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "ENSOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "WLDUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307443.2977562,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321811.1072364,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "AXSUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307429.8403091,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307431.4996896,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "DOTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292866.4272244,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292868.0940144,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "ZKPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770325317.9929817,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "UXLINKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "VIDTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "UNIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307416.2332819,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307417.9021244,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "SXPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "AGIXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "AAVEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314554.1866198,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307428.1589377,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "NEARUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307420.7478182,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307422.4216397,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "WIFUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292876.8904653,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307434.932739,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "WLFIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770311012.3943412,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336152.671241,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "ARBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770300076.3779094,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770296400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "BTRUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770228122.1903539,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770224400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307224.3647654,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "FARTCOINUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314562.9844172,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307438.282436,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "TAOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307439.9599762,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307441.6281073,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "OGUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZAMAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "OPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770303783.0220175,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770300000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307207.0344024,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "TRUMPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292886.8442533,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "DASHUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307460.6517544,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770220857.5013878,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770206400000,
+        "last_candle_short": null
+      }
+    },
+    "LINAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "SPACEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "MEMEFIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "LEVERUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "SYNUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "NEIROETHUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "CRVUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307457.2030108,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292892.4174647,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "XMRUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770300082.2070084,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770296400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292889.102139,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "XPLUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314593.5888164,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307209.297177,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "1000SHIBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307453.1643748,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "FTMUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "HBARUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770300090.2780843,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770296400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307463.5000448,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "SENTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770231628.8836946,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770228000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "1000BONKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292920.654164,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307220.8638446,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "WAVESUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "TRXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314596.48058,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292917.813771,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "GUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "OMNIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "XLMUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307465.187035,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292902.872288,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "CLOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "AMBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "币安人生USDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314407.801318,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321635.2518752,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "BSWUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "OCEANUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770321676.761445,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770318000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321678.4387891,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "PENGUUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292912.1519241,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "VIRTUALUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307233.292698,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321629.429239,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "PIPPINUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770325287.0171878,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "STRAXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ONDOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307246.6557367,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "TSLAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336186.8924859,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307211.584988,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "GWEIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ANKRUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "RENUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "FHEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "UNFIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "GALAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307254.6439052,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "ETCUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292934.5999339,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292936.235782,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "ICPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307250.6972725,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307252.3735034,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "LITUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "APTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292930.584738,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "DGBUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "STABLEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ATOMUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770325301.1018047,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336200.068054,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "0GUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292988.5747473,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "ZORAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "TROYUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "SEIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292949.0873613,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "DUSKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307281.7854733,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321682.9716382,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "我踏马来了USDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770303723.3757272,
+        "last_candle_long": null,
+        "last_candle_short": 1770300000000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "UAIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "IPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770325310.9705138,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336216.4166915,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "TONUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336189.1468441,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336190.8190708,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "POLUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770336211.1753392,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770332400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321680.694463,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "MERLUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "AUCTIONUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZROUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770321667.5226867,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770318000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321669.196762,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "STXUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "JUPUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770303621.625331,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770300000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321692.11727,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "HIFIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ZENUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307279.529598,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770292975.8302805,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "FETUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307293.349168,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770294536.9163458,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "CHZUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770307266.7925637,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770303600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321652.907583,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "INJUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292962.5386934,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307262.8327734,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "TIAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770300152.1536582,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770296400000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307269.681541,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "ROSEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770321689.2489617,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770318000000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307290.4727094,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "42USDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "HUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "RENDERUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292972.987387,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307277.8380573,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "SNTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "GIGGLEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314413.0203872,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321685.2245991,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "COLLECTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "MKRUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "COAIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770242468.980674,
+        "last_candle_long": null,
+        "last_candle_short": 1770238800000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "MONUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "FIGHTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770292895.285077,
+        "last_candle_long": null,
+        "last_candle_short": 1770289200000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "C98USDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770300141.6855752,
+        "last_candle_long": null,
+        "last_candle_short": 1770296400000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770307236.1439629,
+        "last_candle_long": null,
+        "last_candle_short": 1770292800000
+      }
+    },
+    "LDOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292970.7418199,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770307284.6448467,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "XPTUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "PENDLEUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770292985.7392852,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770289200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "RAYSOLUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770314438.8829124,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770310800000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770321696.7278867,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770307200000,
+        "last_candle_short": null
+      }
+    },
+    "ORDERUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ETHFIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770329015.5838845,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770325200000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770336025.950054,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      }
+    },
+    "BERAUSDT": {
+      "1H": {
+        "last_sent_ts_long": 1770325347.4328802,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770321600000,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770306638.166032,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770278400000,
+        "last_candle_short": null
+      }
+    },
+    "SANDUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "PARTIUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770310862.8228965,
+        "last_candle_long": null,
+        "last_candle_short": 1770307200000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    },
+    "ALGOUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770314215.1034052,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "SKRUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770315604.2600622,
+        "last_candle_long": null,
+        "last_candle_short": 1770310800000
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 1770321663.4651759,
+        "last_candle_long": null,
+        "last_candle_short": 1770307200000
+      }
+    },
+    "STRKUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 1770320581.6192029,
+        "last_sent_ts_short": 0,
+        "last_candle_long": 1770292800000,
+        "last_candle_short": null
+      }
+    },
+    "EIGENUSDT": {
+      "1H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      },
+      "4H": {
+        "last_sent_ts_long": 0,
+        "last_sent_ts_short": 0,
+        "last_candle_long": null,
+        "last_candle_short": null
+      }
+    }
+  }
+}

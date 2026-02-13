@@ -1,0 +1,724 @@
+{
+  "symbols": {
+    "ETHUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BTCUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SOLUSDT": {
+      "last_sent_ts_long": 1770219310.9957278,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": 1770192000000,
+      "last_4h_candle_short": null
+    },
+    "XAGUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ALPACAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "XAUUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "XRPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "HYPEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "RIVERUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BNBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "DOGEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "PAXGUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZECUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BNXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "1000PEPEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ARCUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZILUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ALPHAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ADAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SUIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "LINKUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BIRBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AVAXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "PUMPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BULLAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BCHUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "PORT3USDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ENAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "LTCUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ASTERUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "FILUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "WLDUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ENSOUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AXSUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "DOTUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZKPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "UXLINKUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "VIDTUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SXPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AGIXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ARBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "UNIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "NEARUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AAVEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "WLFIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "WIFUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "FARTCOINUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TAOUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "OPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "OGUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZAMAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TRUMPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "LINAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BTRUSDT": {
+      "last_sent_ts_long": 1770219343.861072,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": 1770192000000,
+      "last_4h_candle_short": null
+    },
+    "MEMEFIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "DASHUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SPACEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "LEVERUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "NEIROETHUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "CRVUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SYNUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "XMRUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "1000SHIBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "XPLUSDT": {
+      "last_sent_ts_long": 1770219350.9560187,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": 1770192000000,
+      "last_4h_candle_short": null
+    },
+    "FTMUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "1000BONKUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "HBARUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SENTUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "WAVESUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TRXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "GUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "OMNIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "XLMUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AMBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "币安人生USDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "CLOUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "BSWUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "OCEANUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZKUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "PENGUUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "VIRTUALUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "PIPPINUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "STRAXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ONDOUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "GWEIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TSLAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ANKRUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "RENUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "FHEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "UNFIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "GALAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ETCUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "LITUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ICPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "APTUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "STABLEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "DGBUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ATOMUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZORAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TROYUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "0GUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "SEIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "DUSKUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "UAIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "我踏马来了USDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TONUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "IPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "POLUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "MERLUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "STXUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "AUCTIONUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZROUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "JUPUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "HIFIUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "INJUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "CHZUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "FETUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ZENUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "TIAUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    },
+    "ROSEUSDT": {
+      "last_sent_ts_long": 0,
+      "last_sent_ts_short": 0,
+      "last_4h_candle_long": null,
+      "last_4h_candle_short": null
+    }
+  }
+}
